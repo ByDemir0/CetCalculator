@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CetCalculator.MainPage"
+             BackgroundColor="#F5F5DC">
+
+    <VerticalStackLayout Padding="30" Spacing="30" HorizontalOptions="CenterAndExpand">
+
+        <Entry
+            x:Name="InputEntry"
+            HeightRequest="60"
+            WidthRequest="240"
+            Placeholder="Sayı Girin"
+            FontSize="30"
+            BackgroundColor="White"
+            TextColor="#333333"
+            Keyboard="Numeric"
+            HorizontalTextAlignment="Center"/> 
+
+        <HorizontalStackLayout Spacing="20" HorizontalOptions="CenterAndExpand">
+            <Button Text="-" FontSize="30" Clicked="Operator_Clicked" StyleId="-"  BackgroundColor="#8FBC8F" TextColor="White"/>
+            <Button Text="+" FontSize="30" Clicked="Operator_Clicked" StyleId="+"  BackgroundColor="#8FBC8F" TextColor="White"/>
+            <Button Text="*" FontSize="30" Clicked="Operator_Clicked" StyleId="*"  BackgroundColor="#8FBC8F" TextColor="White"/>
+            <Button Text="/" FontSize="30" Clicked="Operator_Clicked" StyleId="/"  BackgroundColor="#8FBC8F" TextColor="White"/>
+        </HorizontalStackLayout>
+
+        <Button
+            Text="="
+            FontSize="30"
+            HeightRequest="60"
+            WidthRequest="240"
+            CornerRadius="10"
+            BackgroundColor="#795548"
+            TextColor="White"
+            Clicked="OnClicked"/>
+
+        <Label 
+            x:Name="Result" 
+            Text="Sonuç"
+            HeightRequest="60"
+            WidthRequest="240"
+            BackgroundColor="#F4A460"
+            TextColor="#333333"
+            FontSize="30"
+            HorizontalTextAlignment="Center"/>
+
+    </VerticalStackLayout>
+</ContentPage>
